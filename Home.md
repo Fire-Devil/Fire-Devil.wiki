@@ -12,6 +12,14 @@ Users create their own emotive data, which then is translated and viewable to in
 ### Technologies
 [Firebase](https://www.firebase.com/docs/web/quickstart.html)
 
+(Questions for team)
+
+Yeoman?
+Yeoman mobile generator?
+Angular?
+
+
 (to be implemented?)
+
 [Ionic](http://ionicframework.com/docs/api/)
 
